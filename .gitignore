@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Data files (optional - uncomment if needed)
+data/
+
+# Model files (optional - uncomment if large)
+saved_model/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
